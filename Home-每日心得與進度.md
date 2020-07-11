@@ -1,6 +1,8 @@
 # 7/11
 了解了網路傳輸相關內容及API，主要是確認課綱檢測的點都知道了，完成了筆記跟作業一、二，使用到 `JSON.parse(body)` 跟 `process.argv[i]` 是之前沒學過的。
 
+明天繼續完成作業。
+
 # 7/10 
 完成小偷的題目，用背包題目 DP 的方法，網路上查到的方法看不懂......除了[這位](https://segmentfault.com/a/1190000012829866?fbclid=IwAR3yfwbEUh0z0DF6q3gxGEc6n6w8l9RLNMXQgw7pfINLnQMIkRCi2UDJYxI)！
 
