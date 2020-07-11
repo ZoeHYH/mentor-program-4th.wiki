@@ -222,7 +222,7 @@ console.log(物件["key"]) //括弧記法 Bracket notation 取值，因此物件
 
 - 函式
 
-```abap
+```jsx
 
 ```
 
@@ -296,5 +296,5 @@ console.log(typeof function) // function
     	return Expression 
     }
     參數 => Expression //省略 {} 時可省略 return
-    () => {} //沒有參數，不回傳值時
+    () => {} //沒有參數，不回傳值
     ```
