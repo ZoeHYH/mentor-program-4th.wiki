@@ -5,16 +5,17 @@
 
 明天繼續完成作業。
 
-# 7/10 
+# 7/10
+在小夥伴的幫助之下，又回顧了 BFS ，感覺有點懂網路上盛傳的做法了。
+
+看完了 [NET101] 可以看的內容，也稍微看了點 CS75 (Summer 2012) Lecture 0 HTTP Harvard Web Development David Malan，參考了一些前人的筆記來完善自己的筆記，明天繼續完成課程內容，開始寫作業。
+
+# 7/9 
 完成小偷的題目，用背包題目 DP 的方法，網路上查到的方法看不懂......除了[這位](https://segmentfault.com/a/1190000012829866?fbclid=IwAR3yfwbEUh0z0DF6q3gxGEc6n6w8l9RLNMXQgw7pfINLnQMIkRCi2UDJYxI)！
 
 他值得一百顆心心！
 
-收到了信！我的心得無法公開！我以為我的 Notion 方案可以！驚恐！開始搬運心得到 Github 上！
-
-在小夥伴的幫助之下，又回顧了 BFS ，感覺有點懂網路上盛傳的做法了。
-
-看完了 [NET101] 可以看的內容，也稍微看了點 CS75 (Summer 2012) Lecture 0 HTTP Harvard Web Development David Malan，參考了一些前人的筆記來完善自己的筆記，明天繼續完成課程內容，開始寫作業。
+收到了信！把筆記搬到 Github 上好了。
 
 # 7/6
 BFS，廣度優先搜尋法，查到的作法都看不太懂。
