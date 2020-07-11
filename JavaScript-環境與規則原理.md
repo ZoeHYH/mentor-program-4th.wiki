@@ -28,6 +28,10 @@ node 檔案 #在 CLI 印出結果
 node # Enter 進入JavaScript 環境
 #輸入 JavaScript 
 # Ctrl+c 跳出
+process.argv #放在 JavaScript 裡可印出 node 運行時傳入的參數
+process.argv[0] # node 路徑
+process.argv[1] # JavaScript 檔案路徑
+process.argv[其他數字] #後續參數
 ```
 
 ## 輸入外部資料
