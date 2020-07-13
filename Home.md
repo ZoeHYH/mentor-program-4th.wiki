@@ -1,3 +1,13 @@
+# 7/13
+在五倍紅寶石看到了如何將專案與 fork 的源頭同步，弄完後發現 GitHub 專案頁面變成 404 ，還以為我把專案全刪了，結果是 GitHub 出問題，嚇死寶寶了。
+
+突然發現在　VScode 寫 JS 在 ESLint 檢查時會出現「Expected linebreaks to be 'LF' but found 'CRLF'」 訊息。
+
+CRLF 等於 \r\n 只有 windows 用， UNIX 系統用 \n 。 CR 是carriage return的意思， LF 是 line feed 的意思。 
+
+解決方法是把右下角的設定從 CRLF 改成 LF ，我猜是調整 VScode 環境裡的換行方式。
+
+
 # 7/12
 明天完成第四周作業！
 
